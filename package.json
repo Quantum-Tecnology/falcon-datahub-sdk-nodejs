@@ -1,0 +1,40 @@
+{
+  "name": "falcon-datahub-sdk",
+  "version": "0.1.0",
+  "description": "SDK Node.js/TypeScript oficial do Falcon DataHub — dados públicos do Brasil (placas, CNPJ, CEP, FIPE, ações, códigos fiscais e mais).",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test tests/*.test.mjs"
+  },
+  "keywords": [
+    "falcon",
+    "datahub",
+    "placa",
+    "cnpj",
+    "cep",
+    "fipe",
+    "brasil",
+    "sdk"
+  ],
+  "author": "Gustavo Santarosa",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Quantum-Tecnology/falcon-datahub-sdk-nodejs.git"
+  },
+  "homepage": "https://datahub.falcon-server.com.br",
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
