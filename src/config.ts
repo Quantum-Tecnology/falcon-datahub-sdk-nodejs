@@ -1,5 +1,5 @@
 /** Endpoint de produção da API do DataHub (não usar datahub.falcon-server.com.br, que é só o site). */
-export const DEFAULT_BASE_URL = 'https://beta.falcon-server.com.br:8443/data-hub';
+export const DEFAULT_BASE_URL = 'https://datahub-api.falcon-server.com.br';
 
 export interface FalconConfigOptions {
   token?: string;
